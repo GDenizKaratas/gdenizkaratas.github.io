@@ -303,6 +303,14 @@ export const languages = [
 export const posts: Post[] = [
   {
     platform: 'LinkedIn post',
+    date: 'Nov 2026',
+    title: 'Complexity accumulates in small chunks',
+    summary: 'A line from A Philosophy of Software Design that keeps coming back to me when I review AI-generated code.',
+    image: 'images/writing/complexity.png',
+    url: 'https://www.linkedin.com/posts/g-deniz-karatas_softwareengineering-softwaredesign-ai-share-7527003876089274368-OKyP/',
+  },
+  {
+    platform: 'LinkedIn post',
     date: 'Oct 2026',
     title: 'Quick question: 400K of 1M, new topic. What now?',
     summary: 'A one-question quiz: why a long chat costs more on every message, even when the context window is far from full.',
