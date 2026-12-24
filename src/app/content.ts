@@ -303,11 +303,35 @@ export const languages = [
 export const posts: Post[] = [
   {
     platform: 'LinkedIn post',
+    date: 'Dec 2026',
+    title: "Popular doesn't mean safe",
+    summary: 'A skill that reached #1 on the skills.sh trending list turned out to be malware. What to check before installing one.',
+    image: 'images/writing/skills.png',
+    url: 'https://www.linkedin.com/posts/g-deniz-karatas_security-codingagents-softwareengineering-share-7541794587397222400-ivp4/',
+  },
+  {
+    platform: 'LinkedIn post',
+    date: 'Nov 2026',
+    title: 'One broken window is one too many',
+    summary: 'A line from The Pragmatic Programmer, and why it matters more now that coding agents copy what is already in the codebase.',
+    image: 'images/writing/window.png',
+    url: 'https://www.linkedin.com/posts/g-deniz-karatas_softwareengineering-programming-codingagents-share-7532104961648648192-WaK5/',
+  },
+  {
+    platform: 'LinkedIn post',
     date: 'Nov 2026',
     title: 'Complexity accumulates in small chunks',
     summary: 'A line from A Philosophy of Software Design that keeps coming back to me when I review AI-generated code.',
     image: 'images/writing/complexity.png',
     url: 'https://www.linkedin.com/posts/g-deniz-karatas_softwareengineering-softwaredesign-ai-share-7527003876089274368-OKyP/',
+  },
+  {
+    platform: 'LinkedIn post',
+    date: 'Nov 2026',
+    title: 'One tap. Charged twice.',
+    summary: 'How a lost reply and a retry can charge you twice, and how an idempotency key prevents it.',
+    image: 'images/writing/retry.png',
+    url: 'https://www.linkedin.com/posts/g-deniz-karatas_systemdesign-softwareengineering-backend-share-7523750148892590081-5fYd/',
   },
   {
     platform: 'LinkedIn post',
